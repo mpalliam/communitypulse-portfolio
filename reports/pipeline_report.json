@@ -1,0 +1,165 @@
+{
+  "subreddit": "learnprogramming",
+  "window": [
+    "2020-01-01",
+    "2024-01-01"
+  ],
+  "ingest": {
+    "comments": {
+      "rows_read": 3835655,
+      "rows_in_window": 1674889
+    },
+    "posts": {
+      "rows_read": 563594,
+      "rows_in_window": 238644
+    }
+  },
+  "duplicates_removed": {
+    "comments": 0,
+    "posts": 0
+  },
+  "funnel": {
+    "comments": {
+      "rows": 1674889,
+      "deleted_author": 131893,
+      "bot": 35364,
+      "removed_text": 101598,
+      "contributor": 1507632
+    },
+    "posts": {
+      "rows": 238644,
+      "deleted_author": 49630,
+      "bot": 209,
+      "removed_text": 76322,
+      "contributor": 188805
+    }
+  },
+  "contributor_comment_parents": {
+    "found": 1360219,
+    "author_deleted": 144141,
+    "bot": 2572,
+    "outside_window": 700
+  },
+  "distinct_contributors": 270123,
+  "labels": {
+    "by_snapshot": [
+      {
+        "snapshot_date": "2020-04-01",
+        "rows": 2626,
+        "inactive_rate": 0.4375
+      },
+      {
+        "snapshot_date": "2020-07-01",
+        "rows": 3452,
+        "inactive_rate": 0.5012
+      },
+      {
+        "snapshot_date": "2020-10-01",
+        "rows": 3091,
+        "inactive_rate": 0.4769
+      },
+      {
+        "snapshot_date": "2021-01-01",
+        "rows": 2886,
+        "inactive_rate": 0.4584
+      },
+      {
+        "snapshot_date": "2021-04-01",
+        "rows": 2819,
+        "inactive_rate": 0.4491
+      },
+      {
+        "snapshot_date": "2021-07-01",
+        "rows": 2988,
+        "inactive_rate": 0.4605
+      },
+      {
+        "snapshot_date": "2021-10-01",
+        "rows": 3163,
+        "inactive_rate": 0.4145
+      },
+      {
+        "snapshot_date": "2022-01-01",
+        "rows": 3776,
+        "inactive_rate": 0.379
+      },
+      {
+        "snapshot_date": "2022-04-01",
+        "rows": 4546,
+        "inactive_rate": 0.4256
+      },
+      {
+        "snapshot_date": "2022-07-01",
+        "rows": 4629,
+        "inactive_rate": 0.4413
+      },
+      {
+        "snapshot_date": "2022-10-01",
+        "rows": 4423,
+        "inactive_rate": 0.4549
+      },
+      {
+        "snapshot_date": "2023-01-01",
+        "rows": 3745,
+        "inactive_rate": 0.4393
+      },
+      {
+        "snapshot_date": "2023-04-01",
+        "rows": 3319,
+        "inactive_rate": 0.4643
+      },
+      {
+        "snapshot_date": "2023-07-01",
+        "rows": 3034,
+        "inactive_rate": 0.4542
+      },
+      {
+        "snapshot_date": "2023-10-01",
+        "rows": 3657,
+        "inactive_rate": 0.4474
+      }
+    ],
+    "by_split": [
+      {
+        "split": "test",
+        "rows": 10010,
+        "inactive_rate": 0.455
+      },
+      {
+        "split": "train",
+        "rows": 29347,
+        "inactive_rate": 0.4428
+      },
+      {
+        "split": "validation",
+        "rows": 12797,
+        "inactive_rate": 0.4454
+      }
+    ]
+  },
+  "tables": {
+    "comments": {
+      "rows": 1507632
+    },
+    "posts": {
+      "rows": 188805
+    },
+    "reply_edges": {
+      "rows": 1347672
+    },
+    "user_activity_monthly": {
+      "rows": 532020
+    },
+    "contributor_labels": {
+      "rows": 52154
+    }
+  },
+  "interim_tables": {
+    "posts": {
+      "rows": 238644
+    },
+    "author_first_seen": {
+      "rows": 492357
+    }
+  }
+}

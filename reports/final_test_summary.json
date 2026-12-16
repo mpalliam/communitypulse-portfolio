@@ -1,0 +1,13 @@
+{
+  "source": "CommunityPulse final project report (December 2026), Tables 2 and 3",
+  "test_rows": 10010,
+  "inactive_rate": 0.455,
+  "baseline": {
+    "logistic": {"pr_auc": 0.786, "roc_auc": 0.815, "f1": 0.717, "precision": 0.689, "recall": 0.748},
+    "boosting": {"pr_auc": 0.793, "roc_auc": 0.823, "f1": 0.729, "precision": 0.675, "recall": 0.791}
+  },
+  "network_comparison": {
+    "logistic": {"individual": 0.786, "network": 0.706, "combined": 0.786, "gain": 0.0004, "ci": null},
+    "boosting": {"individual": 0.793, "network": 0.722, "combined": 0.793, "gain": 0.0002, "ci": [-0.0010, 0.0014]}
+  }
+}

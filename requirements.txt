@@ -1,2 +1,5 @@
-streamlit>=1.40,<2
-pandas>=2.2,<4
+# Standalone dashboard; no original dataset or model-training environment required.
+streamlit==1.67.0
+plotly==7.1.0
+pandas==3.1.1
+pyarrow==26.0.1
